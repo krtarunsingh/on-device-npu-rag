@@ -1,0 +1,1 @@
+# Sprint Notes — Billing Service\n- migrate invoices to v2 schema\n- anomaly flags shipped\n- retry queue added

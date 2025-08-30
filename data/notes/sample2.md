@@ -1,0 +1,1 @@
+# Meeting — Edge AI\n- DirectML on Copilot+ PCs\n- On-device embeddings for privacy\n- Evaluate QNN EP on Snapdragon NPU
